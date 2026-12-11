@@ -1,6 +1,6 @@
 # mutka-data
 
-Road tiles for the Mutka motorcycle route app (Finland, versions 2026-11 and 2026-12).
+Road tiles for the Mutka motorcycle route app (Finland, versions 2026-11 and 2026-12; Åland from 2026-12e).
 
 Data: Overture Maps Foundation transportation, places and divisions themes (derived from OpenStreetMap and others),
 released 2026-11. Contains information from OpenStreetMap, made available under the Open Database License (ODbL);
